@@ -1,2 +1,15 @@
 .footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px;
+    span{
+        &:first-child{
+            font-weight: bold;
+            font-size: 15px;
+        }
+        &:last-child{
+            font-size: 12px;
+        }
+    }
 }
