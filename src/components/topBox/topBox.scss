@@ -1,3 +1,41 @@
-.topbox{
-    
+@import "../../styles/variables.scss";
+
+.topBox{
+    h1{
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+    .lists{
+        .listItem{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            .user{
+                display: flex;
+                gap: 10px;
+                img{
+                    width: 40px;
+                    height: 40px;
+                    border-radius: 50%;
+                }
+                .userTexts{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                    .username{
+                        font-size: 14px;
+                        font-weight: 400;
+                    }
+                    .email{
+                        font-size: 12px;
+                        font-weight: 200;
+                    }
+                }
+            .amount{
+                font-weight: 500;
+            }
+            }
+        }
+    }
 }
